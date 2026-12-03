@@ -1,0 +1,1 @@
+{"description":"Tiny backend for the PhoneFair AI chatbot. Holds the Gemini API key server-side and proxies chat questions to Gemini.","engines":{"node":">=18"},"name":"phonefair-chatbot-backend","private":true,"scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
